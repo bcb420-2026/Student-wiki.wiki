@@ -34,7 +34,8 @@ This repository wiki will be the main location for wiki updates by students in t
 | RNAseq of primary and recurrent ovarian cancer tumors with and without BRCA1/2 mutations
 |
 |
-|}
+|-
+}
 
 
 == Homework Assignment - Due Feb 24, 2026 ==
@@ -49,4 +50,5 @@ See quercus for details.
 |-
 | [https://github.com/bcb420-2021/ExampleStudent/wiki/Gene-Ontology---example-annotation-resource Gene Ontology(GO) ]
 | Example Student
-|}
+|-
+}
