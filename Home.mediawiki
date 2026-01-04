@@ -26,8 +26,6 @@ This repository wiki will be the main location for wiki updates by students in t
 !width="21%"| Dataset Name
 !width="12%"| Notes from RI 
 !width="13%"| Link to Report
-!width="5%"| 
-!width="5%"| A1
 |-
 | Example Student
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE240829 GSE240829]
