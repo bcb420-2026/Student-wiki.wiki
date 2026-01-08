@@ -32,6 +32,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Julia Gilley
 | https://github.com/bcb420-2026/Julia_Gilley/wiki
 | https://github.com/bcb420-2026/Julia_Gilley
+|-
+| Anzar Alvi
+| https://github.com/bcb420-2026/Anzar_Alvi/wiki
+| https://github.com/bcb420-2026/Anzar_Alvi
 |-}
 
 
