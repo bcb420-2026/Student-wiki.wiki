@@ -24,6 +24,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Caleb Ji
 | https://github.com/bcb420-2026/Caleb_Ji/wiki
 | https://github.com/bcb420-2026/Caleb_Ji
+|-
+| Owen Lo
+| https://github.com/bcb420-2026/Owen_Lo/wiki
+| https://github.com/bcb420-2026/Owen_Lo
 |-}
 
 
