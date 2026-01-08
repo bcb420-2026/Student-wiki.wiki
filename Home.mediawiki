@@ -20,6 +20,12 @@ This repository wiki will be the main location for wiki updates by students in t
 | https://github.com/bcb420-2026/Laeticia_Liawas/wiki
 | https://github.com/bcb420-2026/Laeticia_Liawas
 |-}
+|-
+| Caleb Ji
+| https://github.com/bcb420-2026/Caleb_Ji/wiki
+| https://github.com/bcb420-2026/Caleb_Ji
+|-}
+
 
 
 == Assignment #1 - Sign up page ==
