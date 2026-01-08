@@ -28,6 +28,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Owen Lo
 | https://github.com/bcb420-2026/Owen_Lo/wiki
 | https://github.com/bcb420-2026/Owen_Lo
+|-
+| Julia Gilley
+| https://github.com/bcb420-2026/Julia_Gilley/wiki
+| https://github.com/bcb420-2026/Julia_Gilley
 |-}
 
 
