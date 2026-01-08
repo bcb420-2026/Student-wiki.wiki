@@ -15,6 +15,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Example Student
 | https://github.com/bcb420-2025/Example_Student/wiki
 | https://github.com/bcb420-2025/Example_Student
+|-
+| Laeticia Liawas
+| https://github.com/bcb420-2026/Laeticia_Liawas/wiki
+| https://github.com/bcb420-2026/Laeticia_Liawas
 |-}
 
 
