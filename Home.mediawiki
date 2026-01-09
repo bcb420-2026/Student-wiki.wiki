@@ -65,6 +65,9 @@ This repository wiki will be the main location for wiki updates by students in t
 |https://github.com/bcb420-2026/Hugo_Hudson/wiki
 |https://github.com/bcb420-2026/Hugo_Hudson
 |-
+| Arhan Rupani
+|https://github.com/bcb420-2026/Arhan_Rupani/wiki
+|https://github.com/bcb420-2026/Arhan_Rupani
 
 }
 
