@@ -41,6 +41,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | https://github.com/bcb420-2026/Mary_Lopez/wiki
 |https://github.com/bcb420-2026/Mary_Lopez
 |-
+| Wendy Wan
+| https://github.com/bcb420-2026/Wendy_Wan/wiki
+| https://github.com/bcb420-2026/Wendy_Wan
+|-
 }
 
 
