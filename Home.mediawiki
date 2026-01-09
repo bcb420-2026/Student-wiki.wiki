@@ -36,7 +36,12 @@ This repository wiki will be the main location for wiki updates by students in t
 | Anzar Alvi
 | https://github.com/bcb420-2026/Anzar_Alvi/wiki
 | https://github.com/bcb420-2026/Anzar_Alvi
-|-}
+|-
+| Mary Lopez
+| https://github.com/bcb420-2026/Mary_Lopez/wiki
+|https://github.com/bcb420-2026/Mary_Lopez
+|-
+}
 
 
 
