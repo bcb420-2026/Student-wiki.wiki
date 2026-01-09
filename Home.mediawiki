@@ -45,6 +45,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | https://github.com/bcb420-2026/Wendy_Wan/wiki
 | https://github.com/bcb420-2026/Wendy_Wan
 |-
+| Jeremy Chan
+| https://github.com/bcb420-2026/Jeremy_Chan/wiki
+| https://github.com/bcb420-2026/Jeremy_Chan
+|-
 }
 
 
