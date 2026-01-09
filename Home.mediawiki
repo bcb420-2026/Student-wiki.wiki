@@ -96,7 +96,12 @@ This repository wiki will be the main location for wiki updates by students in t
 | David Atanasov
 | https://github.com/bcb420-2026/David_Atanasov/wiki
 | https://github.com/bcb420-2026/David_Atanasov
-|-}
+|-
+| Zhanyan Guo
+| https://github.com/bcb420-2026/Zhanyan_Guo/wiki
+| https://github.com/bcb420-2026/Zhanyan_Guo
+|-
+}
 
 
 
