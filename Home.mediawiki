@@ -57,6 +57,11 @@ This repository wiki will be the main location for wiki updates by students in t
 |https://github.com/bcb420-2026/Tanaya_Datar/wiki
 |https://github.com/bcb420-2026/Tanaya_Datar
 |-
+| Yuxi Zhang
+|https://github.com/bcb420-2026/Yuxi_Zhang/wiki
+|https://github.com/bcb420-2026/Yuxi_Zhang
+|-
+
 }
 
 
