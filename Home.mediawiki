@@ -92,6 +92,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Feiyang Sun
 | https://github.com/bcb420-2026/Feiyang_Sun/wiki
 | https://github.com/bcb420-2026/Feiyang_Sun
+|-
+| David Atanasov
+| https://github.com/bcb420-2026/David_Atanasov/wiki
+| https://github.com/bcb420-2026/David_Atanasov
 |-}
 
 
