@@ -101,6 +101,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | https://github.com/bcb420-2026/Zhanyan_Guo/wiki
 | https://github.com/bcb420-2026/Zhanyan_Guo
 |-
+| Xiaofeng Li
+| https://github.com/bcb420-2026/Xiaofeng_Li/wiki
+| https://github.com/bcb420-2026/Xiaofeng_Li
+|-
 }
 
 
