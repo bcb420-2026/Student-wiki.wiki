@@ -88,6 +88,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Katie Lee
 | https://github.com/bcb420-2026/Katie_Lee/wiki
 | https://github.com/bcb420-2026/Katie_Lee
+|-
+| Feiyang Sun
+| https://github.com/bcb420-2026/Feiyang_Sun/wiki
+| https://github.com/bcb420-2026/Feiyang_Sun
 |-}
 
 
