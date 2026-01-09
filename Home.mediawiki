@@ -72,6 +72,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Joseph Duraisingh
 | https://github.com/bcb420-2026/Joseph_Duraisingh/wiki
 | https://github.com/bcb420-2026/Joseph_Duraisingh/
+|-
 }
 
 
