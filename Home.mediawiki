@@ -68,7 +68,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Arhan Rupani
 |https://github.com/bcb420-2026/Arhan_Rupani/wiki
 |https://github.com/bcb420-2026/Arhan_Rupani
-
+|-
 }
 
 
