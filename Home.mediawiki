@@ -85,7 +85,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | https://github.com/bcb420-2026/Christine_Cheng/wiki
 | https://github.com/bcb420-2026/Christine_Cheng
 |-
-}
+| Katie Lee
+| https://github.com/bcb420-2026/Katie_Lee/wiki
+| https://github.com/bcb420-2026/Katie_Lee
+|-}
 
 
 
