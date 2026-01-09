@@ -49,6 +49,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | https://github.com/bcb420-2026/Jeremy_Chan/wiki
 | https://github.com/bcb420-2026/Jeremy_Chan
 |-
+| Victoria Pergola
+| https://github.com/bcb420-2026/Victoria_Pergola/wiki
+| https://github.com/bcb420-2026/Victoria_Pergola
+|-
 }
 
 
