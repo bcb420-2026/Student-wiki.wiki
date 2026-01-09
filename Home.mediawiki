@@ -77,6 +77,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | https://github.com/bcb420-2026/Jiaqi_Ma/wiki
 | https://github.com/bcb420-2026/Jiaqi_Ma
 |-
+| Megan Ding
+| https://github.com/bcb420-2026/Megan_Ding/wiki
+| https://github.com/bcb420-2026/Megan_Ding
+|-
 }
 
 
