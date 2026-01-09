@@ -81,6 +81,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | https://github.com/bcb420-2026/Megan_Ding/wiki
 | https://github.com/bcb420-2026/Megan_Ding
 |-
+| Christine Cheng
+| https://github.com/bcb420-2026/Christine_Cheng/wiki
+| https://github.com/bcb420-2026/Christine_Cheng
+|-
 }
 
 
