@@ -130,10 +130,14 @@ This repository wiki will be the main location for wiki updates by students in t
 | Example Student
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE240829 GSE240829]
 | RNAseq of primary and recurrent ovarian cancer tumors with and without BRCA1/2 mutations
+|
+|
 |-
 |Arhan Rupani
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE116256 GSE116256]
 |Single-cell RNA-seq reveals AML hierarchies relevant to disease progression and immunity
+|
+|
 |-
 |-}
 
