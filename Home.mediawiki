@@ -113,10 +113,13 @@ This repository wiki will be the main location for wiki updates by students in t
 | https://github.com/bcb420-2026/Mindy_Lee/wiki
 | https://github.com/bcb420-2026/Mindy_Lee
 |-
-|-
 | Jay Du
 | https://github.com/bcb420-2026/Jay_Du/wiki
 | https://github.com/bcb420-2026/Jay_Du
+|-
+| Sophia Li
+| https://github.com/bcb420-2026/Sophia_Li/wiki
+| https://github.com/bcb420-2026/Sophia_Li
 |-
 
 
