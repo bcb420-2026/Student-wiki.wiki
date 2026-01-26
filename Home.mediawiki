@@ -121,6 +121,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | https://github.com/bcb420-2026/Sophia_Li/wiki
 | https://github.com/bcb420-2026/Sophia_Li
 |-
+| Neyo Thakkar
+| https://github.com/bcb420-2026/Neyo_Thakkar/wiki
+| https://github.com/bcb420-2026/Neyo_Thakkar
+|-
 
 
 
@@ -146,6 +150,11 @@ This repository wiki will be the main location for wiki updates by students in t
 | ✓ Looks good - well formatted record but you will have to the pull the files from 83 GSMs associated with the main record.  Might be a lot to handle.  Would also be fine if you only use a subset of the patients.
 |
 |-
+|Neyo Thakkar
+|[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE198568 GSE198568]
+|Full-length transcriptome sequencing reveals gene expression signatures in human soft tissue sarcomas
+|
+|
 |-}
 
 
