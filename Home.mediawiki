@@ -154,7 +154,10 @@ This repository wiki will be the main location for wiki updates by students in t
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE198568 GSE198568]
 |Full-length transcriptome sequencing reveals gene expression signatures in human soft tissue sarcomas
 |
-|
+|-
+| Sophia Li
+|[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE126964 GSE126964]
+|Genomic characterization of Chinese clear cell renal cell carcinoma
 |-}
 
 
