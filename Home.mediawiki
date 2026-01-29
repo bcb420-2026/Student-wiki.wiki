@@ -167,7 +167,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 |Laeticia Liawas
-|[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE279208]
+|[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE279208 GSE279208]
 |Unraveling potential gene biomarkers for dengue infection through RNA sequencing
 |
 |
