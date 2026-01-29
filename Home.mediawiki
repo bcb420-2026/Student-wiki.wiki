@@ -165,6 +165,12 @@ This repository wiki will be the main location for wiki updates by students in t
 | Temporal multi-omic profiling reveals chemoradiotherapy-specific dualistic metabolic rewiring that supports glioblastoma tumor recurrence (Bulk RNA-Seq)
 |
 |
+|-
+|Laeticia Liawas
+|[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE279208]
+|Unraveling potential gene biomarkers for dengue infection through RNA sequencing
+|
+|
 |-}
 
 
