@@ -173,6 +173,12 @@ This repository wiki will be the main location for wiki updates by students in t
 |Unraveling potential gene biomarkers for dengue infection through RNA sequencing
 |
 |
+|-
+|Caleb Ji
+|[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE268214 GSE268214]
+|RNA-sequencing of Nucleolin gene knockout in Rheumatoid Arthritis fibroblast-like synoviocytes.
+|
+|
 |-}
 
 
