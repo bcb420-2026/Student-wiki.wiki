@@ -151,8 +151,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 |Neyo Thakkar
-|[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE198568 GSE198568]
-|Full-length transcriptome sequencing reveals gene expression signatures in human soft tissue sarcomas
+|[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE171671 GSE171671]
+|Gene regulation by m6A demethylase ALKBH5 in U2OS osteosarcoma
 |
 |
 |-
