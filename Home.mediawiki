@@ -169,9 +169,9 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 |Laeticia Liawas
-|[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE279208 GSE279208]
-|Unraveling potential gene biomarkers for dengue infection through RNA sequencing
-| this record only has the data embedded in each of sub-samples and it is TPM, not counts.  might be difficult to work with. 
+|[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE155672 GSE155672] (UPDATED)
+|Innate Lymphoid Cells Activation and Transcriptomic Changes in Response to Human Dengue Infection
+| 
 |
 |-
 |Caleb Ji
