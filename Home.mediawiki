@@ -179,6 +179,12 @@ This repository wiki will be the main location for wiki updates by students in t
 |RNA-sequencing of Nucleolin gene knockout in Rheumatoid Arthritis fibroblast-like synoviocytes.
 | There is no publication associated with this record
 |
+|-
+|Megan Ding
+|[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE251778 GSE251778]
+|Sex-specific and multiomic integration enhance accuracy of peripheral blood biomarkers of major depressive disorder [RNA-Seq]
+|
+|
 |-}
 
 
