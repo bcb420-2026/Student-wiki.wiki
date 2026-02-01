@@ -151,9 +151,9 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 |Neyo Thakkar
-|[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE171671 GSE171671]
-|Gene regulation by m6A demethylase ALKBH5 in U2OS osteosarcoma
-| There is no publication associated with this GEO record
+|[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE240722 GSE240722] (UPDATED)
+|CD73 contributes to the pathogenesis of Fusion-Negative Rhabdomyosarcoma through the purinergic signaling pathway
+|
 |
 |-
 | Sophia Li
