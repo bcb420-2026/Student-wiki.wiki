@@ -153,31 +153,31 @@ This repository wiki will be the main location for wiki updates by students in t
 |Neyo Thakkar
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE171671 GSE171671]
 |Gene regulation by m6A demethylase ALKBH5 in U2OS osteosarcoma
-|
+| There is no publication associated with this GEO record
 |
 |-
 | Sophia Li
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE126964 GSE126964]
 |Genomic characterization of Chinese clear cell renal cell carcinoma
-|
+| ✓ Looks good
 |
 |- 
 |Jeremy Chan
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE253464 GSE253464]
 | Temporal multi-omic profiling reveals chemoradiotherapy-specific dualistic metabolic rewiring that supports glioblastoma tumor recurrence (Bulk RNA-Seq)
-|
+| ✓ Looks good
 |
 |-
 |Laeticia Liawas
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE279208 GSE279208]
 |Unraveling potential gene biomarkers for dengue infection through RNA sequencing
-|
+| this record only has the data embedded in each of sub-samples and it is TPM, not counts.  might be difficult to work with. 
 |
 |-
 |Caleb Ji
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE268214 GSE268214]
 |RNA-sequencing of Nucleolin gene knockout in Rheumatoid Arthritis fibroblast-like synoviocytes.
-|
+| There is no publication associated with this record
 |
 |-}
 
