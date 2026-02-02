@@ -175,9 +175,9 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 |Caleb Ji
-|[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE268214 GSE268214]
-|RNA-sequencing of Nucleolin gene knockout in Rheumatoid Arthritis fibroblast-like synoviocytes.
-| There is no publication associated with this record
+|[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE235886 GSE235886]
+| RET over-expression in ex-vivo breast cancer brain metastatic cells.
+|
 |
 |-
 |Megan Ding
