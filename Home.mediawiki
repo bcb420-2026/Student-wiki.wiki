@@ -155,12 +155,6 @@ This repository wiki will be the main location for wiki updates by students in t
 |CD73 contributes to the pathogenesis of Fusion-Negative Rhabdomyosarcoma through the purinergic signaling pathway
 | ✓ Looks good
 |
-|-
-| Sophia Li
-|[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE126964 GSE126964]
-|Genomic characterization of Chinese clear cell renal cell carcinoma
-| ✓ Looks good
-|
 |- 
 |Jeremy Chan
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE253464 GSE253464]
@@ -204,6 +198,14 @@ This repository wiki will be the main location for wiki updates by students in t
 |Yuxi Zhang
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE255720 GSE255720] 
 |Dietary fiber is a critical determinant of pathologic ILC2 responses and intestinal inflammation - Bulk RNA-Seq
+|
+|
+|-
+| Sophia Li
+|[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi GSE165870] (UPDATED)
+| Bulk RNA_seq of aplastic anemia (AA) and healthy donors
+|
+|
 |-}
 
 
