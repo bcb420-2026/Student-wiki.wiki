@@ -153,7 +153,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |Neyo Thakkar
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE240722 GSE240722] (UPDATED)
 |CD73 contributes to the pathogenesis of Fusion-Negative Rhabdomyosarcoma through the purinergic signaling pathway
-|
+| ✓ Looks good
 |
 |-
 | Sophia Li
@@ -171,7 +171,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |Laeticia Liawas
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE155672 GSE155672] (UPDATED)
 |Innate Lymphoid Cells Activation and Transcriptomic Changes in Response to Human Dengue Infection
-| 
+|  ✓ Looks good
 |
 |-
 |Caleb Ji
@@ -183,12 +183,12 @@ This repository wiki will be the main location for wiki updates by students in t
 |Megan Ding
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE251778 GSE251778]
 |Sex-specific and multiomic integration enhance accuracy of peripheral blood biomarkers of major depressive disorder [RNA-Seq]
-|
+| ✓ Looks good
 |-
 |Anzar Alvi
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE152218 GSE152218]
 |Tuberculosis in Malnourished Individuals
-|
+| ✓ Looks good
 |
 |-
 |Tanaya Datar
