@@ -200,7 +200,10 @@ This repository wiki will be the main location for wiki updates by students in t
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE110487 GSE110487]
 |Whole blood transcriptome analysis of Septic shock patients according to early therapy response
 | ✓ Looks good
-|
+|-
+|Yuxi Zhang
+|[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE255720 GSE255720] 
+|Dietary fiber is a critical determinant of pathologic ILC2 responses and intestinal inflammation - Bulk RNA-Seq
 |-}
 
 
