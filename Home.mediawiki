@@ -223,8 +223,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 |Julia Gilley
-|[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE295961 GSE295961]
-|Genomic profiling of active vitamin D colonic responses in African- and European-Americans identifies an ancestry-related regulatory variant of POLB
+|[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE309004 GSE309004]
+|Molecular determinants of neoadjuvant chemotherapy resistance in breast cancer: An analysis of gene expression and tumor microenvironment
 |
 |
 |-
