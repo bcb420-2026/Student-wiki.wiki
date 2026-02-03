@@ -125,7 +125,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | https://github.com/bcb420-2026/Neyo_Thakkar/wiki
 | https://github.com/bcb420-2026/Neyo_Thakkar
 |-
-
+| Katie Leung
+| https://github.com/bcb420-2026/Katie_Leung/wiki
+| https://github.com/bcb420-2026/Katie_Leung
+|-
 
 
 
