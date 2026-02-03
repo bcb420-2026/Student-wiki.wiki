@@ -217,10 +217,11 @@ This repository wiki will be the main location for wiki updates by students in t
 | 
 |-
 |Mary Lopez
-|[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE296202] GSE296202
+|[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE296202 GSE296202] 
 |Synaptic effects of interleukin-6 on human iPSC-derived dopaminergic neurons
 |
-|-}
+|-
+}
 
 
 == Homework Assignment - Due Feb 24, 2026 ==
