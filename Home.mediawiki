@@ -260,6 +260,11 @@ This repository wiki will be the main location for wiki updates by students in t
 | Nour Hassan 
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE298563 GSE298563]
 | Bulk RNA-seq is performed on RPMI 2650 cells exposed for 24 hours to either normoxia or hypoxia
+|
+|-
+| Christine cheng
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE255467]
+| Mitochondrial components transferred by MSC-derived exosomes promoted bone regeneration under high salt microenvironment via DRP1/Wnt signaling
 |-}
 
 
