@@ -226,6 +226,11 @@ This repository wiki will be the main location for wiki updates by students in t
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE295961 GSE295961]
 |Genomic profiling of active vitamin D colonic responses in African- and European-Americans identifies an ancestry-related regulatory variant of POLB
 |
+|-
+| Wendy Wan
+|[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE292487 GSE292487]
+| Spatial Metabolomics Reveals Metabolic reprogramming dynamics during ductal carcinoma in situ progression to invasive ductal carcinoma
+| 
 |
 |-}
 
