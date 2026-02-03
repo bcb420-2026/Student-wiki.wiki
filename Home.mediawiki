@@ -239,7 +239,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |-
 | Hugo Hudson
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE110716 GSE110716]
-| RNA-seq of brain tissue from Parkinson's disease patients [coding exome RNA-seq]
+| RNA-seq of brain tissue from Parkinson's disease patients (coding exome RNA-seq)
 |
 |
 |-}
