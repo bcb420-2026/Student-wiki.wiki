@@ -171,7 +171,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |Caleb Ji
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE235886 GSE235886]
 | RET over-expression in ex-vivo breast cancer brain metastatic cells.
-|
+| There is no counts file associated with the main record.  There might be counts by sample but might but adds additional step to collate it all. 
 |
 |-
 |Megan Ding
@@ -201,13 +201,13 @@ This repository wiki will be the main location for wiki updates by students in t
 |Yuxi Zhang
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE255720 GSE255720] 
 |Dietary fiber is a critical determinant of pathologic ILC2 responses and intestinal inflammation - Bulk RNA-Seq
-|
+| ✓ Looks good
 |
 |-
 | Sophia Li
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi GSE165870] (UPDATED)
 | Bulk RNA_seq of aplastic anemia (AA) and healthy donors
-|
+| ✓ Looks good
 |
 |-}
 
