@@ -214,8 +214,12 @@ This repository wiki will be the main location for wiki updates by students in t
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE226507 GSE226507]
 | Systematic characterization of brain cellular crosstalk reveals a novel role for SEMA6D in TREM2-associated microglial function in Alzheimer’s disease
 | 
+|-
+|Mary Lopez
+|[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE296202] GSE296202
+|Synaptic effects of interleukin-6 on human iPSC-derived dopaminergic neurons
 |
-|-}
+-}
 
 
 == Homework Assignment - Due Feb 24, 2026 ==
