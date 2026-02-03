@@ -212,7 +212,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |-
 | Katie Lee
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE226507 GSE226507]
-| Systematic analysis of cellular crosstalk reveals a role for SEMA6D-TREM2 regulating microglial function in Alzheimer’s disease
+| Systematic characterization of brain cellular crosstalk reveals a novel role for SEMA6D in TREM2-associated microglial function in Alzheimer’s disease
 | 
 |
 |-}
