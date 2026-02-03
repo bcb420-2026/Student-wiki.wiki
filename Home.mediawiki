@@ -243,8 +243,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 | Katie Leung
-|[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE204663 GSE204663]
-| Transcrpitomic analysis of Oral lichen planus with immumosuppressive therapy
+|[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE213001 GSE213001]
+| Bulk tissue RNA sequencing from human donors with and without lung fibrosis
 | 
 |
 |-}
