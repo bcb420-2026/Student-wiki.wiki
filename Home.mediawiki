@@ -228,25 +228,25 @@ This repository wiki will be the main location for wiki updates by students in t
 |Julia Gilley
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE309004 GSE309004]
 |Molecular determinants of neoadjuvant chemotherapy resistance in breast cancer: An analysis of gene expression and tumor microenvironment
-|
+| ✓ Looks good
 |
 |-
 | Wendy Wan
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE292487 GSE292487]
 | Spatial Metabolomics Reveals Metabolic reprogramming dynamics during ductal carcinoma in situ progression to invasive ductal carcinoma
-| 
+| missing a citation
 |
 |-
 | Hugo Hudson
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE110716 GSE110716]
 | RNA-seq of brain tissue from Parkinson's disease patients (coding exome RNA-seq)
-|
+| data looks to be RPKM.  
 |
 |-
 | Katie Leung
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE213001 GSE213001]
 | Bulk tissue RNA sequencing from human donors with and without lung fibrosis
-|
+|  ✓ Looks good
 | 
 |-
 | Jiaqi Ma
@@ -258,12 +258,13 @@ This repository wiki will be the main location for wiki updates by students in t
 | Yunze Du
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE223077 GSE223077]
 | Bulk RNA-seq of CRISPRi ADGRG6-kd iAT2 following cigarette smoke exposure
+| ✓ Looks good
 |
 |-
 | Nour Hassan 
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE298563 GSE298563]
 | Bulk RNA-seq is performed on RPMI 2650 cells exposed for 24 hours to either normoxia or hypoxia
-|
+|  ✓ Looks good
 |
 |-
 | Christine cheng
