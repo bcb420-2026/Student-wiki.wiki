@@ -241,15 +241,18 @@ This repository wiki will be the main location for wiki updates by students in t
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE110716 GSE110716]
 | RNA-seq of brain tissue from Parkinson's disease patients (coding exome RNA-seq)
 |
+|
 |-
 | Katie Leung
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE213001 GSE213001]
 | Bulk tissue RNA sequencing from human donors with and without lung fibrosis
+|
 | 
 |-
 | Jiaqi Ma
 |[https://www-ncbi-nlm-nih-gov.myaccess.library.utoronto.ca/geo/query/acc.cgi?acc=GSE121654 GSE121654]
 | single cell RNA sequencing of 76,149 microglia throughout the mouse lifespan and in the injured brain
+|
 |
 |-
 | Yunze Du
@@ -261,15 +264,18 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE298563 GSE298563]
 | Bulk RNA-seq is performed on RPMI 2650 cells exposed for 24 hours to either normoxia or hypoxia
 |
+|
 |-
 | Christine cheng
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE255467 GSE255467]
 | Mitochondrial components transferred by MSC-derived exosomes promoted bone regeneration under high salt microenvironment via DRP1/Wnt signaling
 |
+|
 |-
 | Mindy Lee
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE173955 GSE173955]
 | Integrative analysis of altered genes expressed in human Alzheimer’s disease brain (RNA-Seq)
+|
 |
 |-
 |-}
