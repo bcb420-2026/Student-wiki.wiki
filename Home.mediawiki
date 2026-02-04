@@ -274,9 +274,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 | Mindy Lee
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE173955 GSE173955]
-| Integrative analysis of altered genes expressed in human Alzheimer’s disease brain (RNA-Seq)
-| data is TPM as opposed to counts
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE79544 GSE79544](UPDATED)
+| Idiopathic pulmonary fibrosis bronchoalveolar lavage cells RNA-seq indicates macrophage expression of pro-inflammatory M1/M2 activation concomitant with radical species metabolism inhibition
 |
 |-
 |-}
