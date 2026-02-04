@@ -240,7 +240,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Hugo Hudson
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE110716 GSE110716]
 | RNA-seq of brain tissue from Parkinson's disease patients (coding exome RNA-seq)
-| data looks to be RPKM.  
+| data looks to be RPKM as opposed to counts.  
 |
 |-
 | Katie Leung
@@ -270,13 +270,13 @@ This repository wiki will be the main location for wiki updates by students in t
 | Christine cheng
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE255467 GSE255467]
 | Mitochondrial components transferred by MSC-derived exosomes promoted bone regeneration under high salt microenvironment via DRP1/Wnt signaling
-|
+| only 2 samples per condition
 |
 |-
 | Mindy Lee
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE173955 GSE173955]
 | Integrative analysis of altered genes expressed in human Alzheimer’s disease brain (RNA-Seq)
-|
+| data is TPM as opposed to counts
 |
 |-
 |-}
