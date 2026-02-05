@@ -278,6 +278,11 @@ This repository wiki will be the main location for wiki updates by students in t
 | Idiopathic pulmonary fibrosis bronchoalveolar lavage cells RNA-seq indicates macrophage expression of pro-inflammatory M1/M2 activation concomitant with radical species metabolism inhibition
 |
 |-
+| Victoria Pergola
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE255359 GSE255359]
+| High Mechanical Conditioning by Tumor Extracellular Matrix Stiffness Is a Predictive Biomarker for Antifibrotic Therapy in HER2-Negative Breast Cancer
+| 
+|
 |-}
 
 
