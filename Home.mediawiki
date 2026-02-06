@@ -250,8 +250,8 @@ This repository wiki will be the main location for wiki updates by students in t
 | 
 |-
 | Jiaqi Ma
-|[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE121654 GSE121654]
-| single cell RNA sequencing of 76,149 microglia throughout the mouse lifespan and in the injured brain
+|[https://www-ncbi-nlm-nih-gov.myaccess.library.utoronto.ca/geo/query/acc.cgi GSE209552]
+| Single-cell transcriptomics of human traumatic brain injury reveals activation of endogenous retroviruses in oligodendroglia
 | not human
 |
 |-
