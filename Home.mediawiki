@@ -270,26 +270,26 @@ This repository wiki will be the main location for wiki updates by students in t
 | Christine cheng
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE166605 GSE166605]
 | RNA-sequencing analysis of effect of miR-155 overexpression in human CD14+ monocytes
-✓ Looks good
+| ✓ Looks good
 |
 |-
 | Mindy Lee
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE79544 GSE79544](UPDATED)
 | Idiopathic pulmonary fibrosis bronchoalveolar lavage cells RNA-seq indicates macrophage expression of pro-inflammatory M1/M2 activation concomitant with radical species metabolism inhibition
-✓ Looks good
+| ✓ Looks good
 |
 |-
 | Victoria Pergola
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE255359 GSE255359]
 | High Mechanical Conditioning by Tumor Extracellular Matrix Stiffness Is a Predictive Biomarker for Antifibrotic Therapy in HER2-Negative Breast Cancer
-✓ Looks good
+| ✓ Looks good
 |
 |-
 | Zhanyan Guo
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE205677 GSE205677], 
 [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE182177 GSE182177](control)
 | Saturated Fat Impairs Circadian Transcriptomics through Histone Modification of Enhancers
-✓ Looks good - not sure what you mean by control.  the first study listed looks good.
+| ✓ Looks good - not sure what you mean by control.  the first study listed looks good.
 |
 |-}
 
