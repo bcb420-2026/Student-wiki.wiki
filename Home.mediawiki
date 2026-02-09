@@ -169,7 +169,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE155672 GSE155672] (UPDATED)
 |Innate Lymphoid Cells Activation and Transcriptomic Changes in Response to Human Dengue Infection
 |  ✓ Looks good
-|
+| [A1_LaeticiaLiawas](https://bcb420-2026.github.io/Laeticia_Liawas/bcb420-assignment1)
 |-
 |Caleb Ji
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE253362 GSE253362] (UPDATED)
