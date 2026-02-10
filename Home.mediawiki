@@ -259,7 +259,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE223077 GSE223077]
 | Bulk RNA-seq of CRISPRi ADGRG6-kd iAT2 following cigarette smoke exposure
 | ✓ Looks good
-|
+|[https://bcb420-2026.github.io/Jay_Du/A1_JayDu.html A1_JayDu]
 |-
 | Nour Hassan 
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE298563 GSE298563]
