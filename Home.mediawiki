@@ -205,6 +205,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE255720 GSE255720] 
 |Dietary fiber is a critical determinant of pathologic ILC2 responses and intestinal inflammation - Bulk RNA-Seq
 | ✓ Looks good
+| [https://bcb420-2026.github.io/Yuxi_Zhang/A1/Assignment1_Yuxi_Zhang.html A1_YuxiZhang]
 |
 |-
 | Sophia Li
