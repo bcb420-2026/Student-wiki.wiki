@@ -231,10 +231,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | ✓ Looks good
 |
 |-
-| Wendy Wan
+| Wendy Wan (UPDATED)
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE147507 GSE147507]
 | Transcriptional response to SARS-CoV-2 infection
-| 
+| [https://bcb420-2026.github.io/Wendy_Wan/A1_WendyWan.html A1_WendyWan]
 |
 |-
 | Hugo Hudson
