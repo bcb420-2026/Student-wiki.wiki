@@ -199,6 +199,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE110487 GSE110487]
 |Whole blood transcriptome analysis of Septic shock patients according to early therapy response
 | ✓ Looks good
+|[A1_Owen_Lo](https://bcb420-2026.github.io/Owen_Lo/A1_Owen_Lo.nb.html)
 |
 |-
 |Yuxi Zhang
