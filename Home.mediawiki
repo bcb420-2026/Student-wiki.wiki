@@ -327,4 +327,7 @@ See quercus for details.
 |-
 | [https://github.com/bcb420-2021/ExampleStudent/wiki/Gene-Ontology---example-annotation-resource Gene Ontology(GO) ]
 | Example Student
+|-
+| [https://github.com/bcb420-2026/Laeticia_Liawas/wiki/HW6-%E2%80%90-Annotation-sources WikiPathways ]
+| Laeticia Liawas
 |-}
