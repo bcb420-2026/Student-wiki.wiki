@@ -279,7 +279,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE79544 GSE79544](UPDATED)
 | Idiopathic pulmonary fibrosis bronchoalveolar lavage cells RNA-seq indicates macrophage expression of pro-inflammatory M1/M2 activation concomitant with radical species metabolism inhibition
 | ✓ Looks good
-|
+| [https://bcb420-2026.github.io/Mindy_Lee/A1_MindyLee.html A1_MindyLee]
 |-
 | Victoria Pergola
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE255359 GSE255359]
