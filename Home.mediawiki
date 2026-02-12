@@ -310,7 +310,6 @@ This repository wiki will be the main location for wiki updates by students in t
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE263406 GSE263406]
 | Genome-wide identification of endogenous NMD-targeted RNAs in human stem cells [UPF3B_NPCs]
 |
-|[https://bcb420-2026.github.io/Feiyang_Sun/A1/A1_FeiyangSun.html A1_FeiyangSun]
 |
 |-}
 
