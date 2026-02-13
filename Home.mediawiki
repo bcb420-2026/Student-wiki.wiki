@@ -253,7 +253,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |[https://www-ncbi-nlm-nih-gov.myaccess.library.utoronto.ca/geo/query/acc.cgi?acc=GSE209552 GSE209552](UPDATED)
 | Single-cell transcriptomics of human traumatic brain injury reveals activation of endogenous retroviruses in oligodendroglia
 | not human
-|[A1_JiaqiMa.html](https://github.com/bcb420-2026/Jiaqi_Ma/blob/main/assignment_1/A1_JiaqiMa.html)
+|[https://github.com/bcb420-2026/Jiaqi_Ma/blob/main/assignment_1/A1_JiaqiMa.html A1_JiaqiMa.html]
 |-
 | Yunze Du
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE223077 GSE223077]
