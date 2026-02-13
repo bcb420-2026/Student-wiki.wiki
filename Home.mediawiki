@@ -157,7 +157,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE240722 GSE240722] (UPDATED)
 |CD73 contributes to the pathogenesis of Fusion-Negative Rhabdomyosarcoma through the purinergic signaling pathway
 | ✓ Looks good
-|
+|[https://github.com/bcb420-2026/Neyo_Thakkar/tree/main/A1_ThakkarNeyo A1_ThakkarNeyo]
 |- 
 |Jeremy Chan
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE253464 GSE253464]
