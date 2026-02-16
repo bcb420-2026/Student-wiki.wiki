@@ -151,7 +151,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE116256 GSE116256]
 |Single-cell RNA-seq reveals AML hierarchies relevant to disease progression and immunity
 | ✓ Looks good - well formatted record but you will have to the pull the files from 83 GSMs associated with the main record.  Might be a lot to handle.  Would also be fine if you only use a subset of the patients.
-|
+|[https://htmlpreview.github.io/?https://github.com/bcb420-2026/Arhan_Rupani/blob/main/A1_arhanRupani.html A1_arhanRupani.html]
 |-
 |Neyo Thakkar
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE240722 GSE240722] (UPDATED)
