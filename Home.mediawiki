@@ -309,6 +309,11 @@ This repository wiki will be the main location for wiki updates by students in t
 | Genome-wide identification of endogenous NMD-targeted RNAs in human stem cells [UPF3B_NPCs]
 |
 |
+|-
+| Sabrina Xi
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE236156]
+| Mycobacterium tuberculosis induced interferon pathways distinguish responses of Human Alveolar Macrophages from Monocyte-Derived Macrophages
+| [https://github.com/bcb420-2026/Sabrina_Xi/blob/main/assignment_1/assignment1.html]
 |-}
 
 
