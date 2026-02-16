@@ -130,8 +130,8 @@ This repository wiki will be the main location for wiki updates by students in t
 | https://github.com/bcb420-2026/Katie_Leung
 |-
 | Sabrina Xi
-| https://github.com/bcb420-2026/Sabrina_Xi
 | https://github.com/bcb420-2026/Sabrina_Xi/wiki
+| https://github.com/bcb420-2026/Sabrina_Xi
 |-
 
 
