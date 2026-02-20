@@ -339,6 +339,9 @@ See quercus for details.
 | [https://github.com/bcb420-2026/Laeticia_Liawas/wiki/HW6-%E2%80%90-Annotation-sources WikiPathways ]
 | Laeticia Liawas
 |-
+| [https://github.com/bcb420-2026/Anzar_Alvi/wiki/Annotation-Sources-Exercise MSigDB]
+| Anzar Alvi
+|-
 | WikiPathways
 | Tanaya Datar
 | }
