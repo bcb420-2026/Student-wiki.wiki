@@ -347,4 +347,4 @@ See quercus for details.
 |-
 |[https://github.com/bcb420-2026/Megan_Ding/wiki/Week-6%E2%80%90-Annotation-Resources GWAS Catalog]
 | Megan Ding
-|-}
+|}
