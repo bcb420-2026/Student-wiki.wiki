@@ -342,6 +342,6 @@ See quercus for details.
 | [https://github.com/bcb420-2026/Anzar_Alvi/wiki/Annotation-Sources-Exercise MSigDB]
 | Anzar Alvi
 |-
-| WikiPathways
+| [https://github.com/bcb420-2026/Tanaya_Datar/wiki/Annotation-Sources WikiPathways]
 | Tanaya Datar
 | }
