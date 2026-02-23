@@ -351,6 +351,6 @@ See quercus for details.
 |[https://github.com/bcb420-2026/Jeremy_Chan/wiki/Annotation-sources PANTHER]
 | Jeremy Chan
 |-
-| ClinVar
+| [https://github.com/bcb420-2026/Wendy_Wan/wiki/Journal-9-%E2%80%90-Annotation-Sources ClinVar]
 | Wendy Wan
 |}
