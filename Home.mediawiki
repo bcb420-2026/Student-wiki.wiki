@@ -353,4 +353,7 @@ See quercus for details.
 |-
 | [https://github.com/bcb420-2026/Wendy_Wan/wiki/Journal-9-%E2%80%90-Annotation-Sources ClinVar]
 | Wendy Wan
+|-
+| [https://github.com/bcb420-2026/Caleb_Ji/wiki/Journal-%E2%80%90-Annotation-sources GeneCards]
+| Caleb Ji
 |}
