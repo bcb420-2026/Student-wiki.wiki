@@ -368,4 +368,7 @@ See quercus for details.
 |-
 | [https://github.com/bcb420-2026/Jay_Du/wiki/Annotation-sources KEGG]
 | Jay Du
+|-
+| [https://github.com/bcb420-2026/Feiyang_Sun/wiki/Annotation-Sources:-OMIM Online Mendelian Inheritance in Man (OMIM)]
+| Feiyang Sun
 |}
