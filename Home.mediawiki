@@ -357,6 +357,6 @@ See quercus for details.
 | [https://github.com/bcb420-2026/Caleb_Ji/wiki/Journal-%E2%80%90-Annotation-sources GeneCards]
 | Caleb Ji
 |-
-| [https://github.com/bcb420-2026/Sophia_Li/wiki/Journal-X-%7C-Annotation-Sources Human Phenotype Ontology (HPO)]
+| [https://github.com/bcb420-2026/Sophia_Li/wiki/Journal-X-%E2%80%90-Annotation-Sources Human Phenotype Ontology (HPO)]
 | Sophia Li
 |}
