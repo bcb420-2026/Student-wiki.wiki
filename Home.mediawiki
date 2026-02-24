@@ -363,7 +363,7 @@ See quercus for details.
 | [https://github.com/bcb420-2026/Mindy_Lee/wiki/User:Mindy_Lee-Journal#4-annotation-sources Human Protein Atlas (HPA)]
 | Mindy Lee
 |-
-| [https://github.com/bcb420-2026/ChristineCheng/wiki/Entry-6-%E2%80%90-Annotation-Resources-Homework-Assignment UniProt]
+| [https://github.com/bcb420-2026/Christine_Cheng/wiki/Annotation-Resources-Homework-Assignment UniProt]
 | Christine Cheng
 |-
 | [https://github.com/bcb420-2026/Jay_Du/wiki/Annotation-sources KEGG]
