@@ -360,6 +360,6 @@ See quercus for details.
 | [https://github.com/bcb420-2026/Sophia_Li/wiki/Journal-X-%E2%80%90-Annotation-Sources Human Phenotype Ontology (HPO)]
 | Sophia Li
 |-
-| [https://github.com/bcb420-2026/Mindy_Lee/wiki/User:Mindy_Lee-Journal#4-annotation-sources]
+| [https://github.com/bcb420-2026/Mindy_Lee/wiki/User:Mindy_Lee-Journal#4-annotation-sources Human Protein Atlas (HPA)]
 | Mindy Lee
 |}
