@@ -287,7 +287,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE255359 GSE255359]
 | High Mechanical Conditioning by Tumor Extracellular Matrix Stiffness Is a Predictive Biomarker for Antifibrotic Therapy in HER2-Negative Breast Cancer
 | ✓ Looks good
-|
+| [https://github.com/bcb420-2026/Victoria_Pergola/tree/main/A1 A1_VictoriaPergola]
 |-
 | Zhanyan Guo
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE205677 GSE205677], 
@@ -380,4 +380,7 @@ See quercus for details.
 |-
 | [https://agora.adknowledgeportal.org/ Agora]
 | Hugo Hudson
+|-
+| [https://github.com/bcb420-2026/Victoria_Pergola/wiki/Annotation-Sources/ PharmGKB]
+| Victoria Pergola
 |}
