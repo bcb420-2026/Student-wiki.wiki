@@ -374,4 +374,7 @@ See quercus for details.
 |-
 | [https://github.com/bcb420-2026/Owen_Lo/wiki/Owen_Lo:-Journal-Annotation_Sources GENCODE]
 | Owen Lo
+|-
+| [https://www.ebi.ac.uk/interpro/ InterPro]
+| Katie Leung
 |}
