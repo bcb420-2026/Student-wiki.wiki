@@ -384,6 +384,6 @@ See quercus for details.
 | [https://github.com/bcb420-2026/Victoria_Pergola/wiki/Annotation-Sources/ PharmGKB]
 | Victoria Pergola
 |-
-| [https://github.com/bcb420-2026/Jiaqi_Ma/wiki/Week8/ EnrichR]
+| [https://github.com/bcb420-2026/Jiaqi_Ma/wiki/Week8/ Enrichr]
 | Jiaqi Ma
 |}
