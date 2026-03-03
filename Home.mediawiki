@@ -386,4 +386,7 @@ See quercus for details.
 |-
 | [https://github.com/bcb420-2026/Jiaqi_Ma/wiki/Week8/ Enrichr]
 | Jiaqi Ma
+|-
+| [https://github.com/bcb420-2026/Neyo_Thakkar/wiki/Week-06:-Annotation-%E2%80%90-DisGeNET DisGeNET]
+| Neyo Thakkar
 |}
