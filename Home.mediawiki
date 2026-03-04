@@ -389,4 +389,8 @@ See quercus for details.
 |-
 | [https://github.com/bcb420-2026/Neyo_Thakkar/wiki/Week-06:-Annotation-%E2%80%90-DisGeNET DisGeNET]
 | Neyo Thakkar
+|-
+| [https://github.com/bcb420-2026/Sabrina_Xi/blob/main/in_class_exercises/annotation_sources RefSeq]
+| Sabrina Xi
+|-
 |}
