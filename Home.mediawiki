@@ -272,6 +272,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Bulk RNA-seq is performed on RPMI 2650 cells exposed for 24 hours to either normoxia or hypoxia
 |  ✓ Looks good
 | [https://bcb420-2026.github.io/Nour_Hassan/A1_NourHassan/NourHassan.html A1_NourHassan]
+| [https://bcb420-2026.github.io/Nour_Hassan/A2_NourHassan/NourHassan.html A2_NourHassan]
 |-
 | Christine cheng
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE166605 GSE166605]
