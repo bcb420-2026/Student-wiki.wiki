@@ -285,6 +285,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | RNA-sequencing analysis of effect of miR-155 overexpression in human CD14+ monocytes
 | ✓ Looks good
 | [https://bcb420-2026.github.io/Christine_Cheng/A1/A1_ChristineCheng.html A1_ChristineCheng]
+| [https://bcb420-2026.github.io/Christine_Cheng/A2/A2_ChristineCheng.html A2_ChristineCheng]
 |-
 | Mindy Lee
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE79544 GSE79544](UPDATED)
