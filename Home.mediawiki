@@ -136,14 +136,15 @@ This repository wiki will be the main location for wiki updates by students in t
 
 
 
-== Assignment #1 - Sign up page ==
+== Assignment - Sign up page ==
 
 {|
 !width="20%"| Student Name
 !width="20%"| GEO ID and link
 !width="20%"| Dataset Name
 !width="20%"| Notes from RI 
-!width="20%"| Link to Report
+!width="20%"| Link to A1
+!width="20%"| Link to A2
 |-
 | Example Student
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE240829 GSE240829]
@@ -264,6 +265,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Bulk RNA-seq of CRISPRi ADGRG6-kd iAT2 following cigarette smoke exposure
 | ✓ Looks good
 |[https://bcb420-2026.github.io/Jay_Du/A1_JayDu.html A1_JayDu]
+|[https://bcb420-2026.github.io/Jay_Du/A2_JayDu.html A2_JayDu]
 |-
 | Nour Hassan 
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE298563 GSE298563]
