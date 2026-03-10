@@ -220,6 +220,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Bulk RNA_seq of aplastic anemia (AA) and healthy donors
 | ✓ Looks good
 | [https://bcb420-2026.github.io/Sophia_Li/A1_SophiaLi.html A1_SophiaLi]
+| [https://bcb420-2026.github.io/Sophia_Li/A2_SophiaLi.html A2_SophiaLi]
 |-
 | Katie Lee
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE226507 GSE226507]
