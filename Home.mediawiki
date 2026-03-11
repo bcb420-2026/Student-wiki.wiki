@@ -207,6 +207,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |Whole blood transcriptome analysis of Septic shock patients according to early therapy response
 | ✓ Looks good
 | [https://bcb420-2026.github.io/Owen_Lo/A1_Owen_Lo.nb.html A1_Owen_Lo]
+| [https://bcb420-2026.github.io/Owen_Lo/A2_Owen_Lo.nb.html A2_Owen_Lo]
 |-
 |Yuxi Zhang
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE255720 GSE255720] 
