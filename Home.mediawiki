@@ -195,6 +195,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |Tuberculosis in Malnourished Individuals
 | ✓ Looks good
 | [https://bcb420-2026.github.io/Anzar_Alvi/A1_AnzarAlvi.html A1_AnzarAlvi]
+| [https://bcb420-2026.github.io/Anzar_Alvi/A2/A2_AnzarAlvi.html A2_AnzarAlvi]
 |-
 |Tanaya Datar
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE229150 GSE229150]
