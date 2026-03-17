@@ -145,7 +145,6 @@ This repository wiki will be the main location for wiki updates by students in t
 !width="20%"| Notes from RI 
 !width="20%"| Link to A1
 !width="20%"| Link to A2
-!width="20%"| Link to A3
 |-
 | Example Student
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE240829 GSE240829]
@@ -197,7 +196,6 @@ This repository wiki will be the main location for wiki updates by students in t
 | ✓ Looks good
 | [https://bcb420-2026.github.io/Anzar_Alvi/A1_AnzarAlvi.html A1_AnzarAlvi]
 | [https://bcb420-2026.github.io/Anzar_Alvi/A2/A2_AnzarAlvi.html A2_AnzarAlvi]
-| [https://drive.google.com/file/d/1FlW24kE8zna_2M8ig1vLEhW0iUo-9r9z/view?usp=sharing A3_AnzarAlvi]
 |-
 |Tanaya Datar
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE229150 GSE229150]
