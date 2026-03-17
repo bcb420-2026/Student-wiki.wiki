@@ -170,6 +170,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Temporal multi-omic profiling reveals chemoradiotherapy-specific dualistic metabolic rewiring that supports glioblastoma tumor recurrence (Bulk RNA-Seq)
 | ✓ Looks good
 |[https://bcb420-2026.github.io/Jeremy_Chan/A1_JeremyChan.html A1_JeremyChan]
+|[https://bcb420-2026.github.io/Jeremy_Chan/A2_JeremyChan.html A2_JeremyChan]
 |-
 |Laeticia Liawas
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE155672 GSE155672] (UPDATED)
