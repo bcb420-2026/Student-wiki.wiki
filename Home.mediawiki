@@ -98,7 +98,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | https://github.com/bcb420-2026/Feiyang_Sun
 |-
 | David Atanasov
-| NOTE: I moved to a later presentation sign-up week so there's nothing for you to grade for Week 1 for me
+| NOTE: I moved to a later presentation sign-up week after the template marking sheet was created so there's nothing for you to grade for Week 1 for me
 | 
 |-
 | Zhanyan Guo
