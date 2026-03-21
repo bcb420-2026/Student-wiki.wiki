@@ -190,6 +190,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |Sex-specific and multiomic integration enhance accuracy of peripheral blood biomarkers of major depressive disorder [RNA-Seq]
 | ✓ Looks good
 | [https://github.com/bcb420-2026/Megan_Ding/blob/main/A1_MeganDing.html A1_MeganDing]
+| [https://github.com/bcb420-2026/Megan_Ding/blob/main/A2_MeganDing.html A2_MeganDing]
 |-
 |Anzar Alvi
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE152218 GSE152218]
