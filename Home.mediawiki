@@ -409,4 +409,7 @@ See quercus for details.
 | [https://github.com/bcb420-2026/Sabrina_Xi/blob/main/in_class_exercises/annotation_sources RefSeq]
 | Sabrina Xi
 |-
+| [https://github.com/bcb420-2026/Yuxi_Zhang/wiki/HW-%E2%80%90-Annotation-Sources OMIM]
+| Yuxi Zhang
+|-
 |}
