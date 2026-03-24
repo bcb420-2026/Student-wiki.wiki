@@ -141,6 +141,7 @@ This repository wiki will be the main location for wiki updates by students in t
 !width="20%"| Notes from RI 
 !width="20%"| Link to A1
 !width="20%"| Link to A2
+!width="20%"| Link to A3
 |-
 | Example Student
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE240829 GSE240829]
@@ -167,6 +168,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | ✓ Looks good
 |[https://bcb420-2026.github.io/Jeremy_Chan/A1_JeremyChan.html A1_JeremyChan]
 |[https://bcb420-2026.github.io/Jeremy_Chan/A2_JeremyChan.html A2_JeremyChan]
+|[https://github.com/bcb420-2026/Jeremy_Chan/blob/main/BCB420.pdf A3_JeremyChan]
 |-
 |Laeticia Liawas
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE155672 GSE155672] (UPDATED)
