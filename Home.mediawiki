@@ -305,6 +305,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | ✓ Looks good
 | [https://github.com/bcb420-2026/Victoria_Pergola/tree/main/A1 A1_VictoriaPergola]
 | [https://github.com/bcb420-2026/Victoria_Pergola/blob/main/A2/A2_VictoriaPergola.html A2_VictoriaPergola]
+| [https://github.com/bcb420-2026/Victoria_Pergola/blob/main/A3/A3_Victoria_Pergola.pdf A3_VictoriaPergola]
 |-
 | Zhanyan Guo
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE205677 GSE205677], 
