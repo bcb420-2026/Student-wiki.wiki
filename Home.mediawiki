@@ -414,4 +414,7 @@ See quercus for details.
 | [https://github.com/bcb420-2026/Yuxi_Zhang/wiki/HW-%E2%80%90-Annotation-Sources OMIM]
 | Yuxi Zhang
 |-
+| [https://github.com/bcb420-2026/Julia_Gilley/wiki/12.-Annotation-Sources-Homework Human Disease Ontology (DO)]
+| Julia Gilley
+|-
 |}
