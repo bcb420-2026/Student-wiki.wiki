@@ -226,6 +226,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | ✓ Looks good
 | [https://bcb420-2026.github.io/Sophia_Li/A1_SophiaLi.html A1_SophiaLi]
 | [https://bcb420-2026.github.io/Sophia_Li/A2_SophiaLi.html A2_SophiaLi]
+| [https://bcb420-2026.github.io/Sophia_Li/A3_SophiaLi.pdf A3_SophiaLi]
 |-
 | Katie Lee
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE226507 GSE226507]
