@@ -182,6 +182,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | ✓ Looks good
 | [https://bcb420-2026.github.io/Caleb_Ji/A1_Caleb.html A1_CalebJi]
 | [https://bcb420-2026.github.io/Caleb_Ji/A2_Caleb.html A2_CalebJi]
+| [https://bcb420-2026.github.io/Caleb_Ji/BCB420_A3_presentation_Caleb_Ji.pdf A3_CalebJi]
 |-
 |Megan Ding
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE251778 GSE251778]
