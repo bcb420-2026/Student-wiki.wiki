@@ -241,6 +241,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |Synaptic effects of interleukin-6 on human iPSC-derived dopaminergic neurons
 | missing a citation
 |[https://bcb420-2026.github.io/Mary_Lopez/assignment1.html A1_MaryLopez]
+|[https://bcb420-2026.github.io/Mary_Lopez/A2_MaryLopez.html A2_MaryLopez]
 |-
 |Julia Gilley
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE309004 GSE309004]
