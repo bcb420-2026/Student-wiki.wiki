@@ -242,6 +242,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | missing a citation
 |[https://bcb420-2026.github.io/Mary_Lopez/assignment1.html A1_MaryLopez]
 |[https://bcb420-2026.github.io/Mary_Lopez/A2_MaryLopez.html A2_MaryLopez]
+|[https://github.com/bcb420-2026/Mary_Lopez/blob/main/A3_MaryLopez.pdf A3_MaryLopez]
 |-
 |Julia Gilley
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE309004 GSE309004]
