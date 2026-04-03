@@ -425,4 +425,7 @@ See quercus for details.
 | [https://github.com/bcb420-2026/Julia_Gilley/wiki/12.-Annotation-Sources-Homework Human Disease Ontology (DO)]
 | Julia Gilley
 |-
+| [https://github.com/bcb420-2026/Zhanyan_Guo/wiki/6.2-Annotation-Sources BioGRID]
+| Zhanyan Guo
+|-
 |}
