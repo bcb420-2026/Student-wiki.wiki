@@ -433,6 +433,7 @@ See quercus for details.
 |[https://github.com/bcb420-2026/Mary_Lopez/wiki/Annotation-source STRING]
 |Mary Lopez
 |-
-|[https://github.com/bcb420-2026/Joseph_Duraisingh/wiki/Annotation-Sources BioCyc]
+|[https://github.com/bcb420-2026/Joseph_Duraisingh/wiki/Annotation-Sources gtex]
 |Joseph Duraisingh
+|-
 }
