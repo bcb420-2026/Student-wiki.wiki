@@ -330,10 +330,11 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 | Joseph Duraisingh
-|[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE237281 GSE237281] Late because I uploaded to the wrong place oops!
-| Integrative Analysis of Genome-Wide Epigenetic and Transcriptomic Alterations Reveals Molecular Markers for Diagnosing Pediatric Obstructive Sleep Apnea in Black Females
+|[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE210302 GSE210302]
+| Physiological glucocorticoid receptor activation programs key cell phenotypes and functional epigenomic patterns in human fibroblasts
 |
-|
+|[https://github.com/bcb420-2026/Joseph_Duraisingh/blob/main/A1_JosephDuraisingh.html A1]
+|[https://github.com/bcb420-2026/Joseph_Duraisingh/tree/main/A2 A2]
 |-
 | Feiyang Sun
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE263406 GSE263406]
@@ -432,4 +433,6 @@ See quercus for details.
 |[https://github.com/bcb420-2026/Mary_Lopez/wiki/Annotation-source STRING]
 |Mary Lopez
 |-
+|[https://github.com/bcb420-2026/Joseph_Duraisingh/wiki/Annotation-Sources BioCyc]
+|Joseph Duraisingh
 }
